@@ -1,241 +1,241 @@
 {
-  "updated_at": "2026-12-24T00:05:43.859245+00:00",
-  "cycles": 3,
-  "calibration_ema": 0.893,
+  "updated_at": "2026-12-24T02:05:43.215716+00:00",
+  "cycles": 5,
+  "calibration_ema": 0.926,
   "channels": {
     "biophysical_flow": {
-      "predicted_next": 11847.5,
+      "predicted_next": 12161.2109,
       "expected_std": 4200.0,
-      "last_observed": 15200.0,
-      "last_z": 1.06,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "last_observed": 5420.0,
+      "last_z": -1.78,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_turbidity": {
-      "predicted_next": 11.6344,
-      "expected_std": 6.2414,
-      "last_observed": 14.7,
-      "last_z": 0.62,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 12.0492,
+      "expected_std": 5.905,
+      "last_observed": 6.4,
+      "last_z": -1.02,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_thermoreception": {
-      "predicted_next": 44.6281,
-      "expected_std": 6.1337,
-      "last_observed": 46.4,
-      "last_z": 0.36,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 44.5823,
+      "expected_std": 5.2192,
+      "last_observed": 44.0,
+      "last_z": -0.11,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_baroception": {
-      "predicted_next": 1018.889,
-      "expected_std": 7.2958,
-      "last_observed": 1020.0,
-      "last_z": 0.19,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 1018.9188,
+      "expected_std": 6.4012,
+      "last_observed": 1015.2,
+      "last_z": -0.59,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_olfaction": {
-      "predicted_next": 26.875,
-      "expected_std": 14.3791,
-      "last_observed": 28.0,
-      "last_z": 0.1,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 27.1933,
+      "expected_std": 12.3166,
+      "last_observed": 24.0,
+      "last_z": -0.26,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_hydration": {
-      "predicted_next": 35.1125,
-      "expected_std": 4.3717,
+      "predicted_next": 35.5244,
+      "expected_std": 3.7705,
       "last_observed": 36.5,
-      "last_z": 0.4,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "last_z": 0.26,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_carbon_sink": {
-      "predicted_next": 429.4361,
-      "expected_std": 2.1897,
-      "last_observed": 430.63,
-      "last_z": 0.7,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 429.6137,
+      "expected_std": 2.0512,
+      "last_observed": 427.8,
+      "last_z": -0.93,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "biophysical_biochemical": {
       "predicted_next": 64.0,
-      "expected_std": 4.702,
+      "expected_std": 3.9967,
       "last_observed": 64.0,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "biophysical_biochorus": {
-      "predicted_next": 109.6719,
-      "expected_std": 12.8831,
-      "last_observed": 104.0,
-      "last_z": -0.56,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 108.488,
+      "expected_std": 11.2305,
+      "last_observed": 112.0,
+      "last_z": 0.31,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "civic_enteric": {
-      "predicted_next": 29.2812,
-      "expected_std": 15.1824,
-      "last_observed": 20.0,
-      "last_z": -0.79,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 27.9008,
+      "expected_std": 14.5413,
+      "last_observed": 42.0,
+      "last_z": 1.04,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "civic_cardiovascular": {
       "predicted_next": 21.5,
-      "expected_std": 3.5265,
+      "expected_std": 2.9976,
       "last_observed": 21.5,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "civic_metabolic": {
       "predicted_next": 74.0,
-      "expected_std": 6.2693,
+      "expected_std": 5.3289,
       "last_observed": 74.0,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "civic_shelter": {
       "predicted_next": 51.8,
-      "expected_std": 2.351,
+      "expected_std": 1.9983,
       "last_observed": 51.8,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "civic_vascular": {
       "predicted_next": 86.0,
-      "expected_std": 7.053,
+      "expected_std": 5.995,
       "last_observed": 86.0,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "civic_regeneration": {
       "predicted_next": 1.12,
-      "expected_std": 0.094,
+      "expected_std": 0.0799,
       "last_observed": 1.12,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "civic_immune": {
-      "predicted_next": 0.6915,
-      "expected_std": 0.0635,
+      "predicted_next": 0.6952,
+      "expected_std": 0.0541,
       "last_observed": 0.7,
-      "last_z": 0.16,
+      "last_z": 0.11,
       "precision": 1.0,
       "provenance": "manual",
-      "observations": 3
+      "observations": 5
     },
     "civic_nociception": {
       "predicted_next": 4.4,
-      "expected_std": 0.4702,
+      "expected_std": 0.3997,
       "last_observed": 4.4,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "meta_magnetoreception": {
-      "predicted_next": 2.8262,
-      "expected_std": 1.4539,
-      "last_observed": 3.67,
-      "last_z": 0.75,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 3.0143,
+      "expected_std": 1.2799,
+      "last_observed": 2.67,
+      "last_z": -0.27,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "meta_solar_wind": {
-      "predicted_next": 444.3954,
-      "expected_std": 93.0818,
-      "last_observed": 498.1,
-      "last_z": 0.74,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 464.1374,
+      "expected_std": 86.5086,
+      "last_observed": 428.0,
+      "last_z": -0.42,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "meta_aurora": {
-      "predicted_next": 34.4844,
-      "expected_std": 16.1066,
-      "last_observed": 44.0,
-      "last_z": 0.76,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 45.825,
+      "expected_std": 22.6142,
+      "last_observed": 34.0,
+      "last_z": -0.53,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "meta_orbital_vestibular": {
-      "predicted_next": 16106.4844,
-      "expected_std": 630.8984,
+      "predicted_next": 16293.8562,
+      "expected_std": 647.5745,
       "last_observed": 15840.0,
-      "last_z": -0.42,
-      "precision": 0.25,
+      "last_z": -0.72,
+      "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "meta_crash_margin": {
       "predicted_next": 1.8,
-      "expected_std": 0.3526,
+      "expected_std": 0.2997,
       "last_observed": 1.8,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "meta_chronoception": {
-      "predicted_next": 0.6995,
-      "expected_std": 0.0746,
-      "last_observed": 0.737,
-      "last_z": 0.64,
-      "precision": 1.0,
-      "provenance": "live",
-      "observations": 3
+      "predicted_next": 0.7199,
+      "expected_std": 0.0721,
+      "last_observed": 0.69,
+      "last_z": -0.41,
+      "precision": 0.45,
+      "provenance": "baseline_seed",
+      "observations": 5
     },
     "meta_volition": {
       "predicted_next": 0.72,
-      "expected_std": 0.0549,
+      "expected_std": 0.0467,
       "last_observed": 0.72,
       "last_z": 0.0,
       "precision": 0.45,
       "provenance": "baseline_seed",
-      "observations": 3
+      "observations": 5
     },
     "meta_synesthetic_coherence": {
-      "predicted_next": 67.9094,
-      "expected_std": 6.8136,
-      "last_observed": 66.4,
-      "last_z": -0.27,
+      "predicted_next": 66.249,
+      "expected_std": 6.1322,
+      "last_observed": 65.4,
+      "last_z": -0.17,
       "precision": 1.0,
       "provenance": "computed",
-      "observations": 3
+      "observations": 5
     },
     "meta_noetic_field": {
-      "predicted_next": 0.6816,
-      "expected_std": 0.0711,
+      "predicted_next": 0.6853,
+      "expected_std": 0.0605,
       "last_observed": 0.69,
-      "last_z": 0.15,
+      "last_z": 0.1,
       "precision": 1.0,
       "provenance": "manual",
-      "observations": 3
+      "observations": 5
     }
   }
 }
