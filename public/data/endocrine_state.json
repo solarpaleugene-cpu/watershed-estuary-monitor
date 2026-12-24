@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24T12:59:30.925201+00:00",
+  "updated_at": "2026-12-24T18:52:33.082790+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.477,
+    "mobilization": 0.358,
     "co_regulation": 1.0,
-    "growth": 0.866,
-    "torpor": 0.982
+    "growth": 1.0,
+    "torpor": 0.986
   },
   "posture": {
     "dominant_signal": "co_regulation",
-    "estuary_phase": "Poikilohydric Stasis",
-    "lichen_state": "Curled & Conserving Moisture",
-    "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
-    "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
-    "breath_cycle_seconds": 11.5,
+    "estuary_phase": "Swell & Fruit",
+    "lichen_state": "Hydrated & Photosynthesizing",
+    "water_column": "Clear freshwater replenishment; steady nutrients and low ambient alarm.",
+    "posture_cue": "Good window to build, sew books, repair infrastructure, and place long-horizon bets.",
+    "breath_cycle_seconds": 8.5,
     "half_lives_hours": {
       "mobilization": 12.0,
       "co_regulation": 36.0,
@@ -85,6 +85,20 @@
       "co_regulation": 1.0,
       "growth": 0.866,
       "torpor": 0.982
+    },
+    {
+      "timestamp": "2026-12-24T18:52:27.016230+00:00",
+      "mobilization": 0.347,
+      "co_regulation": 1.0,
+      "growth": 0.976,
+      "torpor": 0.96
+    },
+    {
+      "timestamp": "2026-12-24T18:52:33.082790+00:00",
+      "mobilization": 0.358,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 0.986
     }
   ]
 }
