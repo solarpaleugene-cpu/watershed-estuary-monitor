@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T02:05:43.217047+00:00",
+  "generated_at": "2026-12-24T07:08:08.492631+00:00",
   "status": "accumulating_history",
-  "sample_count": 2,
+  "sample_count": 3,
   "min_samples": 8,
-  "cadence_hours": 2.0,
+  "cadence_hours": 5.0,
   "dynamic_channel_count": 0,
   "couplings": [],
   "live_uptime": {
@@ -19,8 +19,8 @@
     "meta_magnetoreception": 1.0,
     "meta_solar_wind": 1.0,
     "meta_aurora": 1.0,
-    "meta_orbital_vestibular": 0.5,
+    "meta_orbital_vestibular": 0.667,
     "meta_chronoception": 1.0
   },
-  "note": "Collecting longitudinal baseline (2/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
+  "note": "Collecting longitudinal baseline (3/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
 }

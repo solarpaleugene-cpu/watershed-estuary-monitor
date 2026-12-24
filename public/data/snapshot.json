@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T02:05:43.214990+00:00",
+  "generated_at": "2026-12-24T07:08:08.490665+00:00",
   "region": {
     "id": "eugene-lane-or",
     "label": "Willamette Valley / Lane County Estuary",
@@ -89,8 +89,8 @@
       "fallback_value": 5420,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 12161.211,
-      "surprise_z": -1.78,
+      "prior_predicted": 12241.164,
+      "surprise_z": -1.84,
       "precision": 0.45
     },
     {
@@ -113,8 +113,8 @@
       "fallback_value": 6.4,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 12.049,
-      "surprise_z": -1.02,
+      "prior_predicted": 12.153,
+      "surprise_z": -1.12,
       "precision": 0.45
     },
     {
@@ -137,8 +137,8 @@
       "fallback_value": 44.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 44.582,
-      "surprise_z": -0.11,
+      "prior_predicted": 44.55,
+      "surprise_z": -0.12,
       "precision": 0.45
     },
     {
@@ -161,8 +161,8 @@
       "fallback_value": 1015.2,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1018.919,
-      "surprise_z": -0.59,
+      "prior_predicted": 1018.143,
+      "surprise_z": -0.53,
       "precision": 0.45
     },
     {
@@ -185,8 +185,8 @@
       "fallback_value": 24,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 27.193,
-      "surprise_z": -0.26,
+      "prior_predicted": 28.589,
+      "surprise_z": -0.42,
       "precision": 0.45
     },
     {
@@ -209,8 +209,8 @@
       "fallback_value": 36.5,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 35.524,
-      "surprise_z": 0.26,
+      "prior_predicted": 35.814,
+      "surprise_z": 0.21,
       "precision": 0.45
     },
     {
@@ -233,8 +233,8 @@
       "fallback_value": 427.8,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 429.614,
-      "surprise_z": -0.93,
+      "prior_predicted": 429.739,
+      "surprise_z": -1.07,
       "precision": 0.45
     },
     {
@@ -281,8 +281,8 @@
       "fallback_value": 112,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 108.488,
-      "surprise_z": 0.31,
+      "prior_predicted": 107.656,
+      "surprise_z": 0.44,
       "precision": 0.45
     },
     {
@@ -305,8 +305,8 @@
       "fallback_value": 42.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 27.901,
-      "surprise_z": 1.04,
+      "prior_predicted": 26.93,
+      "surprise_z": 1.17,
       "precision": 0.45
     },
     {
@@ -449,8 +449,8 @@
       "fallback_value": 0.68,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.695,
-      "surprise_z": 0.11,
+      "prior_predicted": 0.697,
+      "surprise_z": 0.07,
       "precision": 1.0
     },
     {
@@ -521,8 +521,8 @@
       "fallback_value": 2.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 3.014,
-      "surprise_z": -0.27,
+      "prior_predicted": 3.615,
+      "surprise_z": -0.64,
       "precision": 0.45
     },
     {
@@ -545,8 +545,8 @@
       "fallback_value": 428,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 464.137,
-      "surprise_z": -0.42,
+      "prior_predicted": 504.878,
+      "surprise_z": -0.77,
       "precision": 0.45
     },
     {
@@ -569,8 +569,8 @@
       "fallback_value": 34,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 45.825,
-      "surprise_z": -0.53,
+      "prior_predicted": 49.58,
+      "surprise_z": -0.75,
       "precision": 0.45
     },
     {
@@ -593,8 +593,8 @@
       "fallback_value": 15840,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 16293.856,
-      "surprise_z": -0.72,
+      "prior_predicted": 16425.368,
+      "surprise_z": -0.96,
       "precision": 0.45
     },
     {
@@ -641,8 +641,8 @@
       "fallback_value": 0.69,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.72,
-      "surprise_z": -0.41,
+      "prior_predicted": 0.734,
+      "surprise_z": -0.66,
       "precision": 0.45
     },
     {
@@ -689,8 +689,8 @@
       "fallback_value": 71.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 66.249,
-      "surprise_z": -0.17,
+      "prior_predicted": 65.165,
+      "surprise_z": 0.05,
       "precision": 1.0
     },
     {
@@ -713,8 +713,8 @@
       "fallback_value": 0.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.685,
-      "surprise_z": 0.1,
+      "prior_predicted": 0.687,
+      "surprise_z": 0.06,
       "precision": 1.0
     }
   ],
@@ -743,18 +743,18 @@
   },
   "endocrine": {
     "hormones": {
-      "mobilization": 0.537,
-      "co_regulation": 0.762,
-      "growth": 0.649,
-      "torpor": 0.466
+      "mobilization": 0.619,
+      "co_regulation": 0.899,
+      "growth": 0.703,
+      "torpor": 0.774
     },
     "posture": {
       "dominant_signal": "co_regulation",
-      "estuary_phase": "Polyphonic Tide",
-      "lichen_state": "Steady Crustose Symbiosis",
-      "water_column": "Mixed brackish equilibrium; distinct organisms reading a shared tide gauge.",
-      "posture_cue": "Keep a steady conversational tempo\u2014host a neighbor, mend a tool, stay loose.",
-      "breath_cycle_seconds": 9.5,
+      "estuary_phase": "Poikilohydric Stasis",
+      "lichen_state": "Curled & Conserving Moisture",
+      "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
+      "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
+      "breath_cycle_seconds": 11.5,
       "half_lives_hours": {
         "mobilization": 12.0,
         "co_regulation": 36.0,
@@ -765,10 +765,10 @@
     "hours_elapsed": 0.0
   },
   "active_inference": {
-    "cycles": 5,
-    "calibration_score": 0.926,
-    "max_surprise_z": 1.78,
-    "mean_abs_z": 0.35,
+    "cycles": 7,
+    "calibration_score": 0.943,
+    "max_surprise_z": 1.84,
+    "mean_abs_z": 0.42,
     "surprise_count": 1,
     "surprises": [
       {
@@ -776,10 +776,10 @@
         "nidra_sense": "Fluid Flow / Kinesthesia",
         "cluster": "biophysical",
         "observed": 5420.0,
-        "predicted": 12610.625,
+        "predicted": 12695.908,
         "unit": "cfs",
-        "z": 1.78,
-        "z_signed": -1.78,
+        "z": 1.84,
+        "z_signed": -1.84,
         "direction": "below_prior"
       }
     ],
@@ -797,11 +797,11 @@
       "epistemic_integrity": 1.0
     },
     "couplings": {
-      "generated_at": "2026-12-24T02:05:43.217047+00:00",
+      "generated_at": "2026-12-24T07:08:08.492631+00:00",
       "status": "accumulating_history",
-      "sample_count": 2,
+      "sample_count": 3,
       "min_samples": 8,
-      "cadence_hours": 2.0,
+      "cadence_hours": 5.0,
       "dynamic_channel_count": 0,
       "couplings": [],
       "live_uptime": {
@@ -817,17 +817,17 @@
         "meta_magnetoreception": 1.0,
         "meta_solar_wind": 1.0,
         "meta_aurora": 1.0,
-        "meta_orbital_vestibular": 0.5,
+        "meta_orbital_vestibular": 0.667,
         "meta_chronoception": 1.0
       },
-      "note": "Collecting longitudinal baseline (2/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
+      "note": "Collecting longitudinal baseline (3/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
     }
   },
   "briefings": {
     "seneschal": {
       "label": "Seneschal Mode \u2014 Quantitative Redline Audit",
       "headline": "4 watch/redline channels \u00b7 1 prediction surprises",
-      "body": "Audit: 0 live feeds, 2 manual nodes, 23 regional seeds, 1 opt-in/unconnected. Lowest margin channels: #23 CRASH Margin (Time-to-Impact) (1.8 days, score 6); #7 Thermal / Carbon Sink Load (427.8 ppm, score 22); #13 Shelter / Proprioceptive Envelope (51.8 % hh, score 28). Active-inference deltas: #1 Fluid Flow / Kinesthesia (z=+1.78) LEO CRASH baseline at 1.8 days; AQ composite 70/100.",
+      "body": "Audit: 0 live feeds, 2 manual nodes, 23 regional seeds, 1 opt-in/unconnected. Lowest margin channels: #23 CRASH Margin (Time-to-Impact) (1.8 days, score 6); #7 Thermal / Carbon Sink Load (427.8 ppm, score 22); #13 Shelter / Proprioceptive Envelope (51.8 % hh, score 28). Active-inference deltas: #1 Fluid Flow / Kinesthesia (z=+1.84) LEO CRASH baseline at 1.8 days; AQ composite 70/100.",
       "flagged_channels": [
         "meta_crash_margin",
         "biophysical_carbon_sink",
@@ -836,9 +836,9 @@
     },
     "somatic": {
       "label": "Somatic Mode \u2014 Poikilohydric Posture",
-      "headline": "Polyphonic Tide \u00b7 Steady Crustose Symbiosis",
-      "body": "Estuary Phase: Polyphonic Tide (Steady Crustose Symbiosis). Mixed brackish equilibrium; distinct organisms reading a shared tide gauge. Posture: Keep a steady conversational tempo\u2014host a neighbor, mend a tool, stay loose.",
-      "breath_cycle_seconds": 9.5
+      "headline": "Poikilohydric Stasis \u00b7 Curled & Conserving Moisture",
+      "body": "Estuary Phase: Poikilohydric Stasis (Curled & Conserving Moisture). Slack low tide; high cross-domain noise or nocturnal recovery window. Posture: Step away from long-range optimization. Rest, prune noise, tend the hearth.",
+      "breath_cycle_seconds": 11.5
     }
   },
   "witness_seat": {
