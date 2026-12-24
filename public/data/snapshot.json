@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T07:08:08.490665+00:00",
+  "generated_at": "2026-12-24T12:59:30.925201+00:00",
   "region": {
     "id": "eugene-lane-or",
     "label": "Willamette Valley / Lane County Estuary",
@@ -89,8 +89,8 @@
       "fallback_value": 5420,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 12241.164,
-      "surprise_z": -1.84,
+      "prior_predicted": 12086.443,
+      "surprise_z": -1.82,
       "precision": 0.45
     },
     {
@@ -113,8 +113,8 @@
       "fallback_value": 6.4,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 12.153,
-      "surprise_z": -1.12,
+      "prior_predicted": 12.016,
+      "surprise_z": -1.16,
       "precision": 0.45
     },
     {
@@ -137,8 +137,8 @@
       "fallback_value": 44.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 44.55,
-      "surprise_z": -0.12,
+      "prior_predicted": 45.793,
+      "surprise_z": -0.42,
       "precision": 0.45
     },
     {
@@ -161,8 +161,8 @@
       "fallback_value": 1015.2,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1018.143,
-      "surprise_z": -0.53,
+      "prior_predicted": 1016.73,
+      "surprise_z": -0.29,
       "precision": 0.45
     },
     {
@@ -185,8 +185,8 @@
       "fallback_value": 24,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 28.589,
-      "surprise_z": -0.42,
+      "prior_predicted": 29.805,
+      "surprise_z": -0.6,
       "precision": 0.45
     },
     {
@@ -209,8 +209,8 @@
       "fallback_value": 36.5,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 35.814,
-      "surprise_z": 0.21,
+      "prior_predicted": 36.463,
+      "surprise_z": 0.01,
       "precision": 0.45
     },
     {
@@ -233,8 +233,8 @@
       "fallback_value": 427.8,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 429.739,
-      "surprise_z": -1.07,
+      "prior_predicted": 429.826,
+      "surprise_z": -1.18,
       "precision": 0.45
     },
     {
@@ -281,8 +281,8 @@
       "fallback_value": 112,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 107.656,
-      "surprise_z": 0.44,
+      "prior_predicted": 107.07,
+      "surprise_z": 0.57,
       "precision": 0.45
     },
     {
@@ -305,8 +305,8 @@
       "fallback_value": 42.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 26.93,
-      "surprise_z": 1.17,
+      "prior_predicted": 26.248,
+      "surprise_z": 1.26,
       "precision": 0.45
     },
     {
@@ -449,8 +449,8 @@
       "fallback_value": 0.68,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.697,
-      "surprise_z": 0.07,
+      "prior_predicted": 0.699,
+      "surprise_z": 0.05,
       "precision": 1.0
     },
     {
@@ -521,8 +521,8 @@
       "fallback_value": 2.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 3.615,
-      "surprise_z": -0.64,
+      "prior_predicted": 3.646,
+      "surprise_z": -0.75,
       "precision": 0.45
     },
     {
@@ -545,8 +545,8 @@
       "fallback_value": 428,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 504.878,
-      "surprise_z": -0.77,
+      "prior_predicted": 538.75,
+      "surprise_z": -1.03,
       "precision": 0.45
     },
     {
@@ -569,8 +569,8 @@
       "fallback_value": 34,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 49.58,
-      "surprise_z": -0.75,
+      "prior_predicted": 49.877,
+      "surprise_z": -0.85,
       "precision": 0.45
     },
     {
@@ -593,8 +593,8 @@
       "fallback_value": 15840,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 16425.368,
-      "surprise_z": -0.96,
+      "prior_predicted": 16517.837,
+      "surprise_z": -1.14,
       "precision": 0.45
     },
     {
@@ -641,8 +641,8 @@
       "fallback_value": 0.69,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.734,
-      "surprise_z": -0.66,
+      "prior_predicted": 0.742,
+      "surprise_z": -0.84,
       "precision": 0.45
     },
     {
@@ -689,8 +689,8 @@
       "fallback_value": 71.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 65.165,
-      "surprise_z": 0.05,
+      "prior_predicted": 64.912,
+      "surprise_z": 0.13,
       "precision": 1.0
     },
     {
@@ -713,8 +713,8 @@
       "fallback_value": 0.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.687,
-      "surprise_z": 0.06,
+      "prior_predicted": 0.689,
+      "surprise_z": 0.04,
       "precision": 1.0
     }
   ],
@@ -743,10 +743,10 @@
   },
   "endocrine": {
     "hormones": {
-      "mobilization": 0.619,
-      "co_regulation": 0.899,
-      "growth": 0.703,
-      "torpor": 0.774
+      "mobilization": 0.477,
+      "co_regulation": 1.0,
+      "growth": 0.866,
+      "torpor": 0.982
     },
     "posture": {
       "dominant_signal": "co_regulation",
@@ -765,10 +765,10 @@
     "hours_elapsed": 0.0
   },
   "active_inference": {
-    "cycles": 7,
-    "calibration_score": 0.943,
-    "max_surprise_z": 1.84,
-    "mean_abs_z": 0.42,
+    "cycles": 9,
+    "calibration_score": 0.955,
+    "max_surprise_z": 1.82,
+    "mean_abs_z": 0.47,
     "surprise_count": 1,
     "surprises": [
       {
@@ -776,10 +776,10 @@
         "nidra_sense": "Fluid Flow / Kinesthesia",
         "cluster": "biophysical",
         "observed": 5420.0,
-        "predicted": 12695.908,
+        "predicted": 12530.873,
         "unit": "cfs",
-        "z": 1.84,
-        "z_signed": -1.84,
+        "z": 1.82,
+        "z_signed": -1.82,
         "direction": "below_prior"
       }
     ],
@@ -797,9 +797,9 @@
       "epistemic_integrity": 1.0
     },
     "couplings": {
-      "generated_at": "2026-12-24T07:08:08.492631+00:00",
+      "generated_at": "2026-12-24T12:59:30.927037+00:00",
       "status": "accumulating_history",
-      "sample_count": 3,
+      "sample_count": 4,
       "min_samples": 8,
       "cadence_hours": 5.0,
       "dynamic_channel_count": 0,
@@ -817,17 +817,17 @@
         "meta_magnetoreception": 1.0,
         "meta_solar_wind": 1.0,
         "meta_aurora": 1.0,
-        "meta_orbital_vestibular": 0.667,
+        "meta_orbital_vestibular": 0.75,
         "meta_chronoception": 1.0
       },
-      "note": "Collecting longitudinal baseline (3/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
+      "note": "Collecting longitudinal baseline (4/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
     }
   },
   "briefings": {
     "seneschal": {
       "label": "Seneschal Mode \u2014 Quantitative Redline Audit",
       "headline": "4 watch/redline channels \u00b7 1 prediction surprises",
-      "body": "Audit: 0 live feeds, 2 manual nodes, 23 regional seeds, 1 opt-in/unconnected. Lowest margin channels: #23 CRASH Margin (Time-to-Impact) (1.8 days, score 6); #7 Thermal / Carbon Sink Load (427.8 ppm, score 22); #13 Shelter / Proprioceptive Envelope (51.8 % hh, score 28). Active-inference deltas: #1 Fluid Flow / Kinesthesia (z=+1.84) LEO CRASH baseline at 1.8 days; AQ composite 70/100.",
+      "body": "Audit: 0 live feeds, 2 manual nodes, 23 regional seeds, 1 opt-in/unconnected. Lowest margin channels: #23 CRASH Margin (Time-to-Impact) (1.8 days, score 6); #7 Thermal / Carbon Sink Load (427.8 ppm, score 22); #13 Shelter / Proprioceptive Envelope (51.8 % hh, score 28). Active-inference deltas: #1 Fluid Flow / Kinesthesia (z=+1.82) LEO CRASH baseline at 1.8 days; AQ composite 70/100.",
       "flagged_channels": [
         "meta_crash_margin",
         "biophysical_carbon_sink",
