@@ -6,6 +6,9 @@ on:
     paths:
       - "public/**"
       - ".github/workflows/deploy-pages.yml"
+  workflow_run:
+    workflows: ["Ingest 27.5-Sense Estuary Telemetry"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
