@@ -1,0 +1,44 @@
+name: Ingest 27.5-Sense Estuary Telemetry
+
+on:
+  schedule:
+    # Runs every 6 hours (00:15, 06:15, 12:15, 18:15 UTC)
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live telemetry, run active inference & endocrine metabolism
+        run: python scripts/compute_scores.py
+
+      - name: Optional Amber Chamber witness pulse (runs only if GEMINI_API_KEY secret is set)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python scripts/pulse_observer.py
+          python scripts/compute_scores.py --offline --hours 0
+
+      - name: Commit refreshed static telemetry
+        run: |
+          git config user.name "estuary-telemetry-bot"
+          git config user.email "estuary-bot@users.noreply.github.com"
+          git add public/data/
+          if git diff --cached --quiet; then
+            echo "No telemetry changes to commit."
+          else
+            git commit -m "chore(telemetry): update 27.5-sense estuary snapshot"
+            git push
+          fi

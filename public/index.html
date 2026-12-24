@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>27.5-Sense Watershed Estuary Monitor — Willamette / Lane County</title>
+  <meta name="description" content="A static-first 27.5-sense holistic monitoring instrument modeled on a Yoga Nidra rotation of consciousness, active inference, and estuarine co-regulation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/estuary.css" />
+</head>
+<body>
+  <!-- Ambient poikilohydric breathing glow driven by circulating estuary signals -->
+  <div class="ambient-field" id="ambient-field" aria-hidden="true"></div>
+
+  <div class="shell">
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="brand-block">
+        <div class="eyebrow">
+          <span class="pulse-dot" id="live-dot"></span>
+          <span id="region-label">Willamette Valley / Lane County Estuary</span>
+          <span class="sep">·</span>
+          <span id="updated-at" class="mono">Loading telemetry…</span>
+        </div>
+        <h1>27.5-Sense Watershed Estuary Monitor</h1>
+        <p class="subtitle">
+          A shared tide gauge for sovereign organisms—27 biophysical, civic-somatic, and orbital channels around a quiet 0.5 witness seat. Unconnected channels stay honest open sockets, never simulated.
+        </p>
+      </div>
+
+      <div class="composite-badge" id="composite-badge">
+        <div class="composite-ring">
+          <span class="composite-num mono" id="composite-score">--</span>
+          <span class="composite-unit">VITALITY</span>
+        </div>
+        <div class="composite-meta">
+          <span class="phase-pill" id="estuary-phase-pill">Calibrating…</span>
+          <span class="lichen-sub" id="lichen-state-label">Reading water column</span>
+          <span class="feed-health mono" id="feed-health-label">--/27 connected</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- WATERSHED / CITY LOCATOR BAR -->
+    <section class="card city-bar" aria-label="Choose Your Watershed or City">
+      <div class="city-bar-main">
+        <div class="city-search-wrap">
+          <label for="city-input" class="sr-only">Enter your city</label>
+          <input
+            type="text"
+            id="city-input"
+            placeholder="Switch watershed — enter any city (e.g. Portland, Asheville, Kyoto)…"
+            autocomplete="off"
+          />
+          <button type="button" class="primary-btn" id="city-search-btn">Find City</button>
+          <div class="city-results hidden" id="city-results" role="listbox" aria-label="City matches"></div>
+        </div>
+        <div class="city-actions">
+          <button type="button" class="ghost-btn" id="geo-locate-btn" title="Use browser geolocation for local weather, air, soil, river & bio-chorus">
+            Use My Location
+          </button>
+          <button type="button" class="ghost-btn" id="reset-eugene-btn" title="Return to Eugene / Lane County pilot">
+            Eugene Pilot
+          </button>
+        </div>
+      </div>
+      <div class="city-status mono" id="city-status">
+        Viewing Eugene / Lane County Pilot · Type any city to pull live local weather, AQI, soil moisture, bio-chorus &amp; nearby US river gauges (unmeasured local channels remain open sockets).
+      </div>
+    </section>
+
+    <!-- DUAL-LENS BRIEFING BAR (SOMATIC / SENESCHAL) -->
+    <section class="card briefing-bar" aria-label="Dual-Lens Synthesis Bar">
+      <div class="briefing-top">
+        <div class="lens-toggle" role="tablist" aria-label="Synthesis Lens">
+          <button type="button" class="lens-btn active" data-lens="somatic" role="tab" aria-selected="true">
+            Somatic Posture
+          </button>
+          <button type="button" class="lens-btn" data-lens="seneschal" role="tab" aria-selected="false">
+            Seneschal Audit
+          </button>
+        </div>
+        <div class="briefing-headline mono" id="briefing-headline">--</div>
+      </div>
+      <p class="briefing-body" id="briefing-body">Synthesizing 27-channel water column…</p>
+    </section>
+
+    <!-- AMBIENT WATER-COLUMN / ENDOCRINE STRIP -->
+    <section class="card endocrine-section" aria-label="Circulating Estuary Signals">
+      <div class="section-head">
+        <div>
+          <h2>Ambient Water Column · Circulating Signals</h2>
+          <p class="section-desc">Slow-decaying estuarine state vectors with biological half-lives—no instant whiplash.</p>
+        </div>
+        <div class="endo-meta mono">
+          <span id="preview-badge" class="preview-badge hidden">Interactive Preview Active</span>
+          <button type="button" id="reset-sim-btn" class="ghost-btn hidden">Reset Preview</button>
+        </div>
+      </div>
+
+      <div class="hormone-grid" id="hormone-grid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- 27.5-SENSE YOGA NIDRA ROTATION RING + CHANNEL DRAWER -->
+    <section class="nidra-layout" aria-label="27.5-Sense Sensory Ring and Channel Inspector">
+      <div class="card ring-card">
+        <div class="section-head compact">
+          <div>
+            <h2>27.5-Sense Rotation Ring</h2>
+            <p class="section-desc">Solid wedges are connected channels; dashed outlines are honest open sockets.</p>
+          </div>
+          <div class="rotation-controls">
+            <button type="button" class="ghost-btn" id="rotate-prev" title="Previous sense">‹ Prev</button>
+            <button type="button" class="primary-btn" id="rotate-toggle">Rotate Scan</button>
+            <button type="button" class="ghost-btn" id="rotate-next" title="Next sense">Next ›</button>
+          </div>
+        </div>
+
+        <div class="cluster-pills" id="cluster-pills">
+          <button type="button" class="pill-btn active" data-cluster="all">All 27</button>
+          <button type="button" class="pill-btn" data-cluster="biophysical">I · Watershed (1–9)</button>
+          <button type="button" class="pill-btn" data-cluster="civic_somatic">II · Civic-Somatic (10–18)</button>
+          <button type="button" class="pill-btn" data-cluster="meta_noetic">III · Meta-Noetic (19–27)</button>
+        </div>
+
+        <div class="ring-stage">
+          <svg id="nidra-ring" viewBox="0 0 520 520" role="img" aria-label="27.5-Sense Yoga Nidra Sensory Ring"></svg>
+        </div>
+
+        <div class="ring-legend mono">
+          <span><i class="swatch moss"></i> I · Biophysical</span>
+          <span><i class="swatch amber"></i> II · Civic-Somatic</span>
+          <span><i class="swatch indigo"></i> III · Meta-Noetic</span>
+          <span><i class="swatch open-socket"></i> Unconnected</span>
+          <span><i class="swatch rust-ring"></i> |z| &gt; 1.5 Surprise</span>
+        </div>
+      </div>
+
+      <!-- CHANNEL INSPECTOR DRAWER -->
+      <aside class="card drawer-card" id="channel-drawer" aria-label="Sense Channel Inspector">
+        <!-- Populated by JS -->
+      </aside>
+    </section>
+
+    <!-- 3-CLUSTER COMPLETE 27-CHANNEL MATRIX -->
+    <section class="card matrix-section" aria-label="All 27 Telemetry Channels">
+      <div class="section-head">
+        <div>
+          <h2>Full 27-Channel Ledger</h2>
+          <p class="section-desc">Every open-source endpoint, its provenance (live API, personal opt-in, regional seed, or open socket), and active-inference residual.</p>
+        </div>
+        <div class="matrix-summary mono" id="matrix-summary"></div>
+      </div>
+      <div class="cluster-columns" id="cluster-columns">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- DEEP INSTRUMENTS: ORBITAL CRASH SIMULATOR + AGENCY QUOTIENT -->
+    <section class="instruments-grid">
+      <!-- ORBITAL CRASH / BIO-BLOOM REDLINE SIMULATOR -->
+      <article class="card instrument-card" id="orbital-panel">
+        <div class="section-head compact">
+          <div>
+            <h2>Orbital CRASH · Bio-Bloom Redline</h2>
+            <p class="section-desc">Low Earth Orbit kinetic carrying capacity &amp; 4-vector actor incentive heat bar.</p>
+          </div>
+          <button type="button" class="ghost-btn" id="orbital-reset">Reset Live</button>
+        </div>
+
+        <div class="crash-readout">
+          <div class="crash-metric">
+            <span class="label">Simulated Margin Window</span>
+            <strong class="mono crash-days" id="crash-days-val">1.8 d</strong>
+            <span class="sub mono" id="crash-hours-val">43.2 hours without avoidance</span>
+          </div>
+          <div class="crash-metric">
+            <span class="label">Shell Thermal / Kinetic Load</span>
+            <strong class="mono" id="shell-load-val">--%</strong>
+            <span class="status-tag" id="shell-status-tag">Fragile</span>
+          </div>
+        </div>
+
+        <div class="heatbar-wrap" aria-label="Orbital Shell Carrying Capacity Heat Bar">
+          <div class="heatbar-track">
+            <div class="heatbar-fill" id="orbital-heatbar-fill"></div>
+            <div class="heatbar-marker" style="left: 78%" title="Operational fragility threshold"></div>
+          </div>
+          <div class="heatbar-scale mono">
+            <span>Clear Shell</span>
+            <span>Congested</span>
+            <span>Fragile (2d)</span>
+            <span>Cascade</span>
+          </div>
+        </div>
+
+        <div class="orbital-facts mono" id="orbital-facts"></div>
+
+        <div class="slider-stack" id="orbital-sliders">
+          <!-- Populated by JS -->
+        </div>
+      </article>
+
+      <!-- AGENCY QUOTIENT (AQ) PANEL -->
+      <article class="card instrument-card" id="aq-panel">
+        <div class="section-head compact">
+          <div>
+            <h2>Agency Quotient (AQ) · Soft Signal</h2>
+            <p class="section-desc">Computed strictly from connected signals—unmeasured channels stay blank unless you opt into the What-If sandbox.</p>
+          </div>
+          <div class="aq-controls">
+            <button type="button" class="ghost-btn" id="aq-sandbox-toggle">What-If Sandbox</button>
+            <button type="button" class="ghost-btn hidden" id="aq-reset">Reset</button>
+          </div>
+        </div>
+
+        <div class="aq-readout">
+          <div class="aq-score-box">
+            <span class="label">Composite AQ</span>
+            <strong class="mono aq-score-num" id="aq-score-val">--</strong>
+          </div>
+          <p class="aq-headline" id="aq-headline">--</p>
+        </div>
+
+        <div class="slider-stack" id="aq-sliders">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="aq-coupling-note" id="aq-coupling-note">
+          Unconnected sub-indices (such as personal HRV) are excluded rather than simulated. Connect your biotelemetry in <strong>Sense 18</strong> below to fold your own somatic recovery into AQ.
+        </div>
+      </article>
+    </section>
+
+    <!-- PERSONAL BIOTELEMETRY NODE (SENSE 18) + 0.5 SAKSHI WITNESS SEAT -->
+    <section class="instruments-grid bottom-grid">
+      <!-- PERSONAL BIOTELEMETRY NODE (SENSE 18) -->
+      <article class="card bio-card" id="biotelemetry-node">
+        <div class="section-head compact">
+          <div>
+            <span class="eyebrow-tag mono">SENSE 18 · OPT-IN LOCAL BIOTELEMETRY</span>
+            <h2>Personal Nervous System Node</h2>
+            <p class="section-desc">Never simulated, never uploaded—stays 100% local in your browser.</p>
+          </div>
+          <button type="button" class="ghost-btn hidden" id="bio-disconnect-btn">Disconnect</button>
+        </div>
+
+        <div class="bio-status-panel" id="bio-status-panel">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="bio-tabs" role="tablist" aria-label="Biotelemetry Input Source">
+          <button type="button" class="bio-tab active" data-bio-tab="ble">Live Bluetooth</button>
+          <button type="button" class="bio-tab" data-bio-tab="file">Import File</button>
+          <button type="button" class="bio-tab" data-bio-tab="manual">Manual Opt-In</button>
+          <button type="button" class="bio-tab" data-bio-tab="bridge">Local Bridge</button>
+        </div>
+
+        <!-- TAB 1: LIVE WEB BLUETOOTH (POLAR H10, GARMIN, WAHOO) -->
+        <div class="bio-pane" data-bio-pane="ble">
+          <p class="bio-hint">
+            Pair any standard BLE Heart-Rate strap (<strong>Polar H10</strong>, <strong>Garmin HRM-Pro</strong>, <strong>Wahoo TICKR</strong>) via Web Bluetooth (<code>0x180D</code>). Streams live BPM &amp; RR-intervals to compute real-time <strong>RMSSD HRV (ms)</strong> directly into Sense 18.
+          </p>
+          <div class="bio-action-row">
+            <button type="button" class="primary-btn" id="bio-ble-btn">Pair BLE HR / HRV Strap</button>
+            <span class="mono muted" id="bio-ble-support"></span>
+          </div>
+        </div>
+
+        <!-- TAB 2: LOCAL FILE IMPORT (.CSV / .JSON) -->
+        <div class="bio-pane hidden" data-bio-pane="file">
+          <p class="bio-hint">
+            Import a local <code>.csv</code> or <code>.json</code> export from Garmin, Apple Health, Oura, Polar, or your own <code>manual-field-log.json</code>. Parsed strictly on-device.
+          </p>
+          <div class="bio-action-row">
+            <label class="primary-btn file-btn">
+              Choose CSV / JSON File
+              <input type="file" id="bio-file-input" accept=".json,.csv,application/json,text/csv" hidden />
+            </label>
+            <span class="mono muted">Detects hrv_ms / rmssd / resting_hr / sleep_hours</span>
+          </div>
+        </div>
+
+        <!-- TAB 3: EXPLICIT MANUAL OPT-IN -->
+        <div class="bio-pane hidden" data-bio-pane="manual">
+          <div class="bio-form-grid">
+            <label>
+              <span>HRV / RMSSD (ms)</span>
+              <input type="number" id="bio-input-hrv" min="8" max="220" step="1" placeholder="e.g. 58" />
+            </label>
+            <label>
+              <span>Sleep (hours)</span>
+              <input type="number" id="bio-input-sleep" min="0" max="16" step="0.1" placeholder="e.g. 7.4" />
+            </label>
+            <label>
+              <span>Resting HR (bpm)</span>
+              <input type="number" id="bio-input-bpm" min="32" max="150" step="1" placeholder="e.g. 56" />
+            </label>
+          </div>
+          <div class="bio-action-row" style="margin-top:10px">
+            <button type="button" class="primary-btn" id="bio-manual-save">Apply to Sense 18</button>
+            <span class="mono muted">Stored only in this browser's localStorage</span>
+          </div>
+        </div>
+
+        <!-- TAB 4: LOCAL JSON BRIDGE (FUTURE-READY COMPANION / ESP32 / SHORTCUTS) -->
+        <div class="bio-pane hidden" data-bio-pane="bridge">
+          <p class="bio-hint">
+            Connect a local companion script, Home Assistant, Apple Shortcut, or ESP32/mycelium sensor server returning JSON: <code>{"hrv_ms": 58, "bpm": 60, "sleep_hours": 7.5}</code>. Polls every 15s.
+          </p>
+          <div class="note-row">
+            <input type="url" id="bio-bridge-url" placeholder="http://localhost:8766/biotelemetry.json" />
+            <button type="button" class="primary-btn" id="bio-bridge-connect">Connect</button>
+          </div>
+        </div>
+
+        <div class="bio-feedback mono hidden" id="bio-feedback"></div>
+      </article>
+
+      <!-- 0.5 SAKSHI WITNESS SEAT -->
+      <article class="card witness-card" id="witness-seat">
+        <div class="section-head compact">
+          <div>
+            <span class="eyebrow-tag mono">SENSE 27.5 · NEVER SCORED</span>
+            <h2>Sakshi — The 0.5 Witness Seat</h2>
+          </div>
+          <button type="button" class="ghost-btn" id="next-prompt-btn">Next Inquiry</button>
+        </div>
+
+        <blockquote class="nidra-prompt" id="witness-prompt">
+          Notice the weight of the body in the chair; notice what the screen is asking you to brace against; notice what you actually have hands to touch today.
+        </blockquote>
+
+        <div class="quorum-block">
+          <div class="quorum-head">
+            <span class="label">Drop a Somatic Quorum Secretion</span>
+            <span class="mono muted" id="quorum-count-label">Local browser preview</span>
+          </div>
+          <div class="quorum-buttons" id="quorum-buttons">
+            <button type="button" class="quorum-btn" data-posture="grounded">
+              <strong>Grounded</strong>
+              <span>+Co-Regulation</span>
+            </button>
+            <button type="button" class="quorum-btn" data-posture="building">
+              <strong>Building</strong>
+              <span>+Growth</span>
+            </button>
+            <button type="button" class="quorum-btn" data-posture="stretched">
+              <strong>Stretched</strong>
+              <span>+Vigilance / Rest</span>
+            </button>
+            <button type="button" class="quorum-btn" data-posture="resting">
+              <strong>Resting</strong>
+              <span>+Torpor / Stasis</span>
+            </button>
+          </div>
+          <div class="note-row">
+            <input type="text" id="quorum-note-input" placeholder="Optional brief field note (e.g. 'Rain on oak, mending bench')…" maxlength="160" />
+            <button type="button" class="ghost-btn" id="export-log-btn" title="Download updated manual-field-log.json">Export Log JSON</button>
+          </div>
+          <ul class="quorum-log" id="quorum-log"></ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ACTIVE-INFERENCE & PROPRIOCEPTION INSPECTION HATCH -->
+    <article class="card ai-card" id="active-inference">
+      <div class="section-head compact">
+        <div>
+          <span class="eyebrow-tag mono">SELF-RECURSIVE EPISTEMIC LOOP</span>
+          <h2>Active Inference &amp; Proprioception</h2>
+        </div>
+        <span class="mono muted" id="ai-cycle-label">Cycle --</span>
+      </div>
+
+      <div class="ai-stats-grid" id="ai-stats-grid">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="sub-block">
+        <h3>Prediction-Error Surprises (|z| &gt; 1.5)</h3>
+        <div id="surprise-list" class="surprise-list"></div>
+      </div>
+
+      <div class="sub-block">
+        <div class="sub-block-head">
+          <h3>Empirical Cross-Channel Couplings (Self-Discovered)</h3>
+          <span class="mono muted" id="couplings-meta">--</span>
+        </div>
+        <div id="couplings-panel" class="couplings-panel"></div>
+      </div>
+
+      <details class="amber-hatch">
+        <summary>
+          <span>Open Inspection Hatch · Amber Chamber Witness Log</span>
+          <span class="mono muted">Optional poetic diff</span>
+        </summary>
+        <div id="pulse-log-list" class="pulse-log-list"></div>
+      </details>
+    </article>
+
+    <footer class="site-footer">
+      <div class="mono">
+        27.5-Sense Watershed Estuary Monitor · Static-First Open Telemetry ·
+        <a href="./data/snapshot.json" target="_blank" rel="noopener">snapshot.json</a> ·
+        <a href="./data/endocrine_state.json" target="_blank" rel="noopener">endocrine_state.json</a> ·
+        <a href="./data/couplings.json" target="_blank" rel="noopener">couplings.json</a> ·
+        <a href="./data/history.jsonl" target="_blank" rel="noopener">history.jsonl</a>
+      </div>
+      <div class="footer-note">
+        Polyphonic co-regulation in a shared watershed — keep your own helm.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Zero-CORS bundle fallback so opening index.html directly via file:// works immediately -->
+  <script src="./data/bundle.js"></script>
+  <script src="./js/watershed_client.js"></script>
+  <script src="./js/biotelemetry.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

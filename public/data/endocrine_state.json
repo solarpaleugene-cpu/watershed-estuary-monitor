@@ -1,0 +1,48 @@
+{
+  "updated_at": "2026-12-24T00:05:37.161546+00:00",
+  "hours_elapsed": 0.4,
+  "hormones": {
+    "mobilization": 0.305,
+    "co_regulation": 0.634,
+    "growth": 0.545,
+    "torpor": 0.341
+  },
+  "posture": {
+    "dominant_signal": "co_regulation",
+    "estuary_phase": "Polyphonic Tide",
+    "lichen_state": "Steady Crustose Symbiosis",
+    "water_column": "Mixed brackish equilibrium; distinct organisms reading a shared tide gauge.",
+    "posture_cue": "Keep a steady conversational tempo\u2014host a neighbor, mend a tool, stay loose.",
+    "breath_cycle_seconds": 9.5,
+    "half_lives_hours": {
+      "mobilization": 12.0,
+      "co_regulation": 36.0,
+      "growth": 48.0,
+      "torpor": 18.0
+    }
+  },
+  "quorum_count": 1,
+  "history": [
+    {
+      "timestamp": "2026-12-23T03:07:49.226027+00:00",
+      "mobilization": 0.523,
+      "co_regulation": 0.626,
+      "growth": 0.563,
+      "torpor": 0.357
+    },
+    {
+      "timestamp": "2026-12-23T23:41:22.465499+00:00",
+      "mobilization": 0.312,
+      "co_regulation": 0.589,
+      "growth": 0.468,
+      "torpor": 0.314
+    },
+    {
+      "timestamp": "2026-12-24T00:05:37.161546+00:00",
+      "mobilization": 0.305,
+      "co_regulation": 0.634,
+      "growth": 0.545,
+      "torpor": 0.341
+    }
+  ]
+}

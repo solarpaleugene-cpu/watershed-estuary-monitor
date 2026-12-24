@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-24T00:05:43.869284+00:00",
+  "status": "accumulating_history",
+  "sample_count": 1,
+  "min_samples": 8,
+  "cadence_hours": 6.0,
+  "dynamic_channel_count": 0,
+  "couplings": [],
+  "live_uptime": {
+    "biophysical_flow": 1.0,
+    "biophysical_turbidity": 1.0,
+    "biophysical_thermoreception": 1.0,
+    "biophysical_baroception": 1.0,
+    "biophysical_olfaction": 1.0,
+    "biophysical_hydration": 1.0,
+    "biophysical_carbon_sink": 1.0,
+    "biophysical_biochorus": 1.0,
+    "civic_enteric": 1.0,
+    "meta_magnetoreception": 1.0,
+    "meta_solar_wind": 1.0,
+    "meta_aurora": 1.0,
+    "meta_chronoception": 1.0
+  },
+  "note": "Collecting longitudinal baseline (1/8 cycles logged). Empirical cross-channel correlations and lagged lead/lag couplings will activate automatically once enough cycles accumulate."
+}
