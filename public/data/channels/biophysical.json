@@ -36,8 +36,8 @@
       "fallback_value": 5420,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 11631.267,
-      "surprise_z": -1.71,
+      "prior_predicted": 11352.922,
+      "surprise_z": -1.63,
       "precision": 0.45
     },
     {
@@ -60,8 +60,8 @@
       "fallback_value": 6.4,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 11.431,
-      "surprise_z": -1.16,
+      "prior_predicted": 11.015,
+      "surprise_z": -1.12,
       "precision": 0.45
     },
     {
@@ -84,8 +84,8 @@
       "fallback_value": 44.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 45.719,
-      "surprise_z": -0.51,
+      "prior_predicted": 44.084,
+      "surprise_z": -0.02,
       "precision": 0.45
     },
     {
@@ -108,8 +108,8 @@
       "fallback_value": 1015.2,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1014.269,
-      "surprise_z": 0.2,
+      "prior_predicted": 1014.147,
+      "surprise_z": 0.27,
       "precision": 0.45
     },
     {
@@ -132,7 +132,7 @@
       "fallback_value": 24,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 31.59,
+      "prior_predicted": 30.977,
       "surprise_z": -0.94,
       "precision": 0.45
     },
@@ -156,8 +156,8 @@
       "fallback_value": 36.5,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 35.928,
-      "surprise_z": 0.21,
+      "prior_predicted": 35.184,
+      "surprise_z": 0.51,
       "precision": 0.45
     },
     {
@@ -180,8 +180,8 @@
       "fallback_value": 427.8,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 429.932,
-      "surprise_z": -1.32,
+      "prior_predicted": 429.962,
+      "surprise_z": -1.36,
       "precision": 0.45
     },
     {
@@ -228,8 +228,8 @@
       "fallback_value": 112,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 107.073,
-      "surprise_z": 0.73,
+      "prior_predicted": 107.364,
+      "surprise_z": 0.77,
       "precision": 0.45
     }
   ]
