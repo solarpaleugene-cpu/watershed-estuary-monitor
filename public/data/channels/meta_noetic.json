@@ -36,8 +36,8 @@
       "fallback_value": 2.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 3.98,
-      "surprise_z": -1.0,
+      "prior_predicted": 3.825,
+      "surprise_z": -0.95,
       "precision": 0.45
     },
     {
@@ -60,8 +60,8 @@
       "fallback_value": 428,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 535.238,
-      "surprise_z": -1.07,
+      "prior_predicted": 558.082,
+      "surprise_z": -1.25,
       "precision": 0.45
     },
     {
@@ -84,8 +84,8 @@
       "fallback_value": 34,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 54.069,
-      "surprise_z": -1.08,
+      "prior_predicted": 46.002,
+      "surprise_z": -0.59,
       "precision": 0.45
     },
     {
@@ -108,8 +108,8 @@
       "fallback_value": 15840,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 16582.854,
-      "surprise_z": -1.27,
+      "prior_predicted": 16628.569,
+      "surprise_z": -1.36,
       "precision": 0.45
     },
     {
@@ -156,8 +156,8 @@
       "fallback_value": 0.69,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.734,
-      "surprise_z": -0.79,
+      "prior_predicted": 0.725,
+      "surprise_z": -0.68,
       "precision": 0.45
     },
     {
@@ -204,8 +204,8 @@
       "fallback_value": 71.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 64.806,
-      "surprise_z": 0.18,
+      "prior_predicted": 64.691,
+      "surprise_z": 0.25,
       "precision": 1.0
     },
     {
@@ -228,8 +228,8 @@
       "fallback_value": 0.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.689,
-      "surprise_z": 0.03,
+      "prior_predicted": 0.69,
+      "surprise_z": 0.02,
       "precision": 1.0
     }
   ]
