@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "organism": "Estuary Breath Sandbox",
+  "branch": "sandbox/estuary-breath",
+  "breath_count": 0,
+  "stage": "spore",
+  "stages_order": [
+    "spore",
+    "hypha",
+    "thallus",
+    "crustose",
+    "fruiting"
+  ],
+  "stage_thresholds": {
+    "spore": 0,
+    "hypha": 4,
+    "thallus": 12,
+    "crustose": 24,
+    "fruiting": 40
+  },
+  "last_breath_at": null,
+  "last_breath_phase": null,
+  "last_estuary_phase": null,
+  "last_hormones": null,
+  "active_hypotheses": [
+    "Can circulating water-column chemistry (Mobilization, Co-Regulation, Growth, Torpor) genuinely govern *what kind* of developmental action a breath chooses—including choosing stillness, pruning, or calibration during Torpor instead of always adding features?",
+    "As 6-hour and 12-hour ticks accumulate in history.jsonl, which real cross-domain couplings emerge in the Willamette watershed without manual heuristics?",
+    "How can the 27.5-sense interface become more directly felt (somatic/acoustic/spatial cadence) rather than merely read like a spreadsheet, while preserving 100% honest open sockets?"
+  ],
+  "matured_organs": [
+    "27.5-sense Yoga Nidra rotation ring & open-socket grammar",
+    "Active-inference prior & surprise loop (priors.json)",
+    "4-hormone half-life endocrine engine (endocrine_engine.py)",
+    "Longitudinal memory & lagged coupling discovery (history.jsonl, discover_couplings.py)",
+    "On-device Web Bluetooth / file / bridge biotelemetry node (Sense 18)"
+  ],
+  "next_developmental_edges": [
+    "Poikilohydric acoustic/harmonic drone or generative breath soundscape (Web Audio API, opt-in mute-by-default) driven by the 4 circulating hormones",
+    "Multi-day hormone & vitality tide chart rendering real history.jsonl trajectories",
+    "Additional live CORS-friendly city adapters (e.g., US state CDC wastewater lookup, NOAA tide/streamfall enrichment) without faking unmeasured channels",
+    "Self-calibration diagnostics tracking prediction Brier/MAE error over time"
+  ]
+}
