@@ -36,8 +36,8 @@
       "fallback_value": 42.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 24.909,
-      "surprise_z": 1.42,
+      "prior_predicted": 24.827,
+      "surprise_z": 1.43,
       "precision": 0.45
     },
     {
