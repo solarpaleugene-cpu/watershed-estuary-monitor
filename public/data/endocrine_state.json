@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26T06:59:05.634740+00:00",
+  "updated_at": "2026-12-26T12:52:13.459991+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.39,
+    "mobilization": 0.888,
     "co_regulation": 1.0,
     "growth": 1.0,
     "torpor": 1.0
   },
   "posture": {
     "dominant_signal": "co_regulation",
-    "estuary_phase": "Poikilohydric Stasis",
-    "lichen_state": "Curled & Conserving Moisture",
-    "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
-    "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
-    "breath_cycle_seconds": 11.5,
+    "estuary_phase": "Braced Estuary",
+    "lichen_state": "Cortex Tightened \u2014 Active Triage",
+    "water_column": "Fast turbid tide; high salinity push from upper shells or acute shocks.",
+    "posture_cue": "Narrow focus to physical readiness, local supply margins, and clear ground truth.",
+    "breath_cycle_seconds": 6.5,
     "half_lives_hours": {
       "mobilization": 12.0,
       "co_regulation": 36.0,
@@ -180,6 +180,20 @@
     {
       "timestamp": "2026-12-26T06:59:05.634740+00:00",
       "mobilization": 0.39,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-26T12:52:07.639959+00:00",
+      "mobilization": 0.888,
+      "co_regulation": 1.0,
+      "growth": 0.969,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-26T12:52:13.459991+00:00",
+      "mobilization": 0.888,
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 1.0
