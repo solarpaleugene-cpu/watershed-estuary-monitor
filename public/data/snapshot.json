@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T06:57:53.588243+00:00",
+  "generated_at": "2026-12-27T12:54:18.458092+00:00",
   "region": {
     "id": "eugene-lane-or",
     "label": "Willamette Valley / Lane County Estuary",
@@ -89,8 +89,8 @@
       "fallback_value": 5420,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 10415.045,
-      "surprise_z": -1.4,
+      "prior_predicted": 10661.828,
+      "surprise_z": -1.45,
       "precision": 0.45
     },
     {
@@ -113,8 +113,8 @@
       "fallback_value": 6.4,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 10.485,
-      "surprise_z": -1.34,
+      "prior_predicted": 11.592,
+      "surprise_z": -1.42,
       "precision": 0.45
     },
     {
@@ -137,8 +137,8 @@
       "fallback_value": 44.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 44.419,
-      "surprise_z": -0.17,
+      "prior_predicted": 44.014,
+      "surprise_z": -0.01,
       "precision": 0.45
     },
     {
@@ -161,8 +161,8 @@
       "fallback_value": 1015.2,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1015.234,
-      "surprise_z": -0.01,
+      "prior_predicted": 1017.052,
+      "surprise_z": -0.38,
       "precision": 0.45
     },
     {
@@ -185,8 +185,8 @@
       "fallback_value": 24,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 32.413,
-      "surprise_z": -1.35,
+      "prior_predicted": 32.494,
+      "surprise_z": -1.38,
       "precision": 0.45
     },
     {
@@ -209,8 +209,8 @@
       "fallback_value": 36.5,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 33.617,
-      "surprise_z": 1.43,
+      "prior_predicted": 33.371,
+      "surprise_z": 1.48,
       "precision": 0.45
     },
     {
@@ -233,8 +233,8 @@
       "fallback_value": 427.8,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 430.19,
-      "surprise_z": -1.47,
+      "prior_predicted": 429.9,
+      "surprise_z": -1.14,
       "precision": 0.45
     },
     {
@@ -281,8 +281,8 @@
       "fallback_value": 112,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 115.161,
-      "surprise_z": -0.6,
+      "prior_predicted": 115.863,
+      "surprise_z": -0.74,
       "precision": 0.45
     },
     {
@@ -305,7 +305,7 @@
       "fallback_value": 42.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 24.665,
+      "prior_predicted": 24.655,
       "surprise_z": 1.43,
       "precision": 0.45
     },
@@ -521,8 +521,8 @@
       "fallback_value": 2.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1.859,
-      "surprise_z": 1.02,
+      "prior_predicted": 1.786,
+      "surprise_z": 1.16,
       "precision": 0.45
     },
     {
@@ -545,8 +545,8 @@
       "fallback_value": 428,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 439.677,
-      "surprise_z": -0.16,
+      "prior_predicted": 427.632,
+      "surprise_z": 0.01,
       "precision": 0.45
     },
     {
@@ -569,8 +569,8 @@
       "fallback_value": 34,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 27.773,
-      "surprise_z": 0.7,
+      "prior_predicted": 27.044,
+      "surprise_z": 0.86,
       "precision": 0.45
     },
     {
@@ -593,8 +593,8 @@
       "fallback_value": 15840,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 16721.838,
-      "surprise_z": -1.4,
+      "prior_predicted": 16732.855,
+      "surprise_z": -1.42,
       "precision": 0.45
     },
     {
@@ -641,8 +641,8 @@
       "fallback_value": 0.69,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.677,
-      "surprise_z": 0.43,
+      "prior_predicted": 0.67,
+      "surprise_z": 0.7,
       "precision": 0.45
     },
     {
@@ -689,8 +689,8 @@
       "fallback_value": 71.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 64.753,
-      "surprise_z": 0.31,
+      "prior_predicted": 64.83,
+      "surprise_z": 0.27,
       "precision": 1.0
     },
     {
@@ -743,7 +743,7 @@
   },
   "endocrine": {
     "hormones": {
-      "mobilization": 0.453,
+      "mobilization": 0.41,
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 1.0
@@ -765,10 +765,10 @@
     "hours_elapsed": 0.0
   },
   "active_inference": {
-    "cycles": 31,
-    "calibration_score": 0.966,
-    "max_surprise_z": 1.47,
-    "mean_abs_z": 0.51,
+    "cycles": 33,
+    "calibration_score": 0.96,
+    "max_surprise_z": 1.48,
+    "mean_abs_z": 0.53,
     "surprise_count": 0,
     "surprises": [],
     "proprioception": {
@@ -785,47 +785,13 @@
       "epistemic_integrity": 1.0
     },
     "couplings": {
-      "generated_at": "2026-12-27T06:57:53.591455+00:00",
+      "generated_at": "2026-12-27T12:54:18.463167+00:00",
       "status": "active",
-      "sample_count": 15,
+      "sample_count": 16,
       "min_samples": 8,
       "cadence_hours": 5.9,
       "dynamic_channel_count": 13,
       "couplings": [
-        {
-          "source_id": "biophysical_flow",
-          "source_number": 1,
-          "source_name": "Fluid Flow / Kinesthesia",
-          "source_cluster": "biophysical",
-          "target_id": "meta_chronoception",
-          "target_number": 24,
-          "target_name": "Chronoception (Time Horizon)",
-          "target_cluster": "meta_noetic",
-          "r": 0.957,
-          "t_stat": 11.47,
-          "n": 14,
-          "lag_cycles": 1,
-          "lag_hours": 5.9,
-          "direction": "positive",
-          "cross_domain": true
-        },
-        {
-          "source_id": "biophysical_turbidity",
-          "source_number": 2,
-          "source_name": "Turbidity / Ocular Clarity",
-          "source_cluster": "biophysical",
-          "target_id": "meta_chronoception",
-          "target_number": 24,
-          "target_name": "Chronoception (Time Horizon)",
-          "target_cluster": "meta_noetic",
-          "r": 0.957,
-          "t_stat": 11.36,
-          "n": 14,
-          "lag_cycles": 1,
-          "lag_hours": 5.9,
-          "direction": "positive",
-          "cross_domain": true
-        },
         {
           "source_id": "biophysical_biochorus",
           "source_number": 9,
@@ -835,12 +801,29 @@
           "target_number": 24,
           "target_name": "Chronoception (Time Horizon)",
           "target_cluster": "meta_noetic",
-          "r": -0.937,
-          "t_stat": 8.06,
-          "n": 11,
+          "r": -0.952,
+          "t_stat": 9.85,
+          "n": 12,
           "lag_cycles": 4,
           "lag_hours": 23.6,
           "direction": "inverse",
+          "cross_domain": true
+        },
+        {
+          "source_id": "biophysical_flow",
+          "source_number": 1,
+          "source_name": "Fluid Flow / Kinesthesia",
+          "source_cluster": "biophysical",
+          "target_id": "meta_chronoception",
+          "target_number": 24,
+          "target_name": "Chronoception (Time Horizon)",
+          "target_cluster": "meta_noetic",
+          "r": 0.935,
+          "t_stat": 9.14,
+          "n": 14,
+          "lag_cycles": 2,
+          "lag_hours": 11.8,
+          "direction": "positive",
           "cross_domain": true
         },
         {
@@ -852,12 +835,29 @@
           "target_number": 20,
           "target_name": "Solar Wind / Radiation Sense",
           "target_cluster": "meta_noetic",
-          "r": -0.9,
-          "t_stat": 7.16,
-          "n": 14,
+          "r": -0.914,
+          "t_stat": 8.11,
+          "n": 15,
           "lag_cycles": 1,
           "lag_hours": 5.9,
           "direction": "inverse",
+          "cross_domain": true
+        },
+        {
+          "source_id": "biophysical_turbidity",
+          "source_number": 2,
+          "source_name": "Turbidity / Ocular Clarity",
+          "source_cluster": "biophysical",
+          "target_id": "meta_chronoception",
+          "target_number": 24,
+          "target_name": "Chronoception (Time Horizon)",
+          "target_cluster": "meta_noetic",
+          "r": 0.913,
+          "t_stat": 7.78,
+          "n": 14,
+          "lag_cycles": 2,
+          "lag_hours": 11.8,
+          "direction": "positive",
           "cross_domain": true
         },
         {
@@ -869,46 +869,46 @@
           "target_number": 19,
           "target_name": "Magnetoreception",
           "target_cluster": "meta_noetic",
-          "r": 0.889,
-          "t_stat": 5.82,
-          "n": 11,
-          "lag_cycles": 4,
-          "lag_hours": 23.6,
+          "r": 0.891,
+          "t_stat": 6.78,
+          "n": 14,
+          "lag_cycles": 2,
+          "lag_hours": 11.8,
           "direction": "positive",
           "cross_domain": true
         },
         {
-          "source_id": "biophysical_flow",
-          "source_number": 1,
-          "source_name": "Fluid Flow / Kinesthesia",
+          "source_id": "biophysical_turbidity",
+          "source_number": 2,
+          "source_name": "Turbidity / Ocular Clarity",
           "source_cluster": "biophysical",
-          "target_id": "biophysical_turbidity",
-          "target_number": 2,
-          "target_name": "Turbidity / Ocular Clarity",
+          "target_id": "biophysical_flow",
+          "target_number": 1,
+          "target_name": "Fluid Flow / Kinesthesia",
           "target_cluster": "biophysical",
-          "r": 0.937,
-          "t_stat": 9.69,
+          "r": 0.933,
+          "t_stat": 9.38,
           "n": 15,
-          "lag_cycles": 0,
-          "lag_hours": 0.0,
+          "lag_cycles": 1,
+          "lag_hours": 5.9,
           "direction": "positive",
           "cross_domain": false
         },
         {
-          "source_id": "biophysical_biochorus",
-          "source_number": 9,
-          "source_name": "Acoustic / Bio-Chorus",
+          "source_id": "biophysical_flow",
+          "source_number": 1,
+          "source_name": "Fluid Flow / Kinesthesia",
           "source_cluster": "biophysical",
-          "target_id": "meta_magnetoreception",
-          "target_number": 19,
-          "target_name": "Magnetoreception",
+          "target_id": "meta_aurora",
+          "target_number": 21,
+          "target_name": "Auroral / Ionospheric Glow",
           "target_cluster": "meta_noetic",
-          "r": -0.862,
-          "t_stat": 5.88,
-          "n": 14,
+          "r": 0.86,
+          "t_stat": 6.08,
+          "n": 15,
           "lag_cycles": 1,
           "lag_hours": 5.9,
-          "direction": "inverse",
+          "direction": "positive",
           "cross_domain": true
         },
         {
@@ -916,36 +916,36 @@
           "source_number": 24,
           "source_name": "Chronoception (Time Horizon)",
           "source_cluster": "meta_noetic",
-          "target_id": "meta_magnetoreception",
-          "target_number": 19,
-          "target_name": "Magnetoreception",
-          "target_cluster": "meta_noetic",
-          "r": 0.921,
-          "t_stat": 8.18,
-          "n": 14,
+          "target_id": "biophysical_hydration",
+          "target_number": 6,
+          "target_name": "Hydration / Soil Moisture",
+          "target_cluster": "biophysical",
+          "r": 0.857,
+          "t_stat": 6.01,
+          "n": 15,
           "lag_cycles": 1,
           "lag_hours": 5.9,
           "direction": "positive",
-          "cross_domain": false
+          "cross_domain": true
         }
       ],
       "live_uptime": {
         "biophysical_flow": 1.0,
         "biophysical_turbidity": 1.0,
         "biophysical_thermoreception": 1.0,
-        "biophysical_baroception": 0.933,
+        "biophysical_baroception": 0.938,
         "biophysical_olfaction": 1.0,
         "biophysical_hydration": 1.0,
-        "biophysical_carbon_sink": 1.0,
+        "biophysical_carbon_sink": 0.938,
         "biophysical_biochorus": 1.0,
         "civic_enteric": 1.0,
         "meta_magnetoreception": 1.0,
         "meta_solar_wind": 1.0,
         "meta_aurora": 1.0,
-        "meta_orbital_vestibular": 0.867,
+        "meta_orbital_vestibular": 0.875,
         "meta_chronoception": 1.0
       },
-      "note": "Scanned 13 dynamic channels across 15 longitudinal cycles (~5.9h cadence); surfaced 8 statistically significant couplings."
+      "note": "Scanned 13 dynamic channels across 16 longitudinal cycles (~5.9h cadence); surfaced 8 statistically significant couplings."
     }
   },
   "briefings": {
