@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T01:11:27.906948+00:00",
+  "updated_at": "2026-12-28T07:30:37.830033+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.786,
+    "mobilization": 0.941,
     "co_regulation": 1.0,
     "growth": 1.0,
     "torpor": 1.0
@@ -278,6 +278,20 @@
     {
       "timestamp": "2026-12-28T01:11:27.906948+00:00",
       "mobilization": 0.786,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-28T07:30:30.067068+00:00",
+      "mobilization": 0.926,
+      "co_regulation": 1.0,
+      "growth": 0.963,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-28T07:30:37.830033+00:00",
+      "mobilization": 0.941,
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 1.0
