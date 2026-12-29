@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29T01:52:46.154143+00:00",
+  "updated_at": "2026-12-29T07:23:53.304380+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.638,
+    "mobilization": 1.0,
     "co_regulation": 1.0,
     "growth": 1.0,
-    "torpor": 0.93
+    "torpor": 1.0
   },
   "posture": {
-    "dominant_signal": "co_regulation",
+    "dominant_signal": "mobilization",
     "estuary_phase": "Braced Estuary",
     "lichen_state": "Cortex Tightened \u2014 Active Triage",
     "water_column": "Fast turbid tide; high salinity push from upper shells or acute shocks.",
@@ -337,6 +337,20 @@
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 0.93
+    },
+    {
+      "timestamp": "2026-12-29T07:23:47.391886+00:00",
+      "mobilization": 1.0,
+      "co_regulation": 1.0,
+      "growth": 0.973,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T07:23:53.304380+00:00",
+      "mobilization": 1.0,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 1.0
     }
   ]
 }
