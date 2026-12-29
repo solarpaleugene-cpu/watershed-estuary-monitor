@@ -36,8 +36,8 @@
       "fallback_value": 5420,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 10712.245,
-      "surprise_z": -1.45,
+      "prior_predicted": 10566.11,
+      "surprise_z": -1.42,
       "precision": 0.45
     },
     {
@@ -60,8 +60,8 @@
       "fallback_value": 6.4,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 11.385,
-      "surprise_z": -1.17,
+      "prior_predicted": 10.983,
+      "surprise_z": -1.13,
       "precision": 0.45
     },
     {
@@ -84,8 +84,8 @@
       "fallback_value": 44.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 42.956,
-      "surprise_z": 0.22,
+      "prior_predicted": 42.984,
+      "surprise_z": 0.25,
       "precision": 0.45
     },
     {
@@ -108,8 +108,8 @@
       "fallback_value": 1015.2,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1007.463,
-      "surprise_z": 1.2,
+      "prior_predicted": 1005.494,
+      "surprise_z": 1.34,
       "precision": 0.45
     },
     {
@@ -132,8 +132,8 @@
       "fallback_value": 24,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 30.024,
-      "surprise_z": -0.99,
+      "prior_predicted": 29.408,
+      "surprise_z": -0.92,
       "precision": 0.45
     },
     {
@@ -156,8 +156,8 @@
       "fallback_value": 36.5,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 34.125,
-      "surprise_z": 0.9,
+      "prior_predicted": 34.431,
+      "surprise_z": 0.86,
       "precision": 0.45
     },
     {
@@ -180,8 +180,8 @@
       "fallback_value": 427.8,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 430.23,
-      "surprise_z": -1.43,
+      "prior_predicted": 430.254,
+      "surprise_z": -1.44,
       "precision": 0.45
     },
     {
@@ -228,8 +228,8 @@
       "fallback_value": 112,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 120.665,
-      "surprise_z": -1.49,
+      "prior_predicted": 121.139,
+      "surprise_z": -1.51,
       "precision": 0.45
     }
   ]
