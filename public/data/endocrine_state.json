@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T12:58:38.001078+00:00",
+  "updated_at": "2026-12-30T18:55:31.484708+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.513,
+    "mobilization": 0.373,
     "co_regulation": 1.0,
     "growth": 1.0,
     "torpor": 1.0
@@ -23,20 +23,6 @@
   },
   "quorum_count": 1,
   "history": [
-    {
-      "timestamp": "2026-12-24T18:52:27.016230+00:00",
-      "mobilization": 0.347,
-      "co_regulation": 1.0,
-      "growth": 0.976,
-      "torpor": 0.96
-    },
-    {
-      "timestamp": "2026-12-24T18:52:33.082790+00:00",
-      "mobilization": 0.358,
-      "co_regulation": 1.0,
-      "growth": 1.0,
-      "torpor": 0.986
-    },
     {
       "timestamp": "2026-12-25T01:05:25.845182+00:00",
       "mobilization": 0.275,
@@ -355,6 +341,20 @@
     {
       "timestamp": "2026-12-30T12:58:38.001078+00:00",
       "mobilization": 0.513,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T18:55:14.338883+00:00",
+      "mobilization": 0.364,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 0.999
+    },
+    {
+      "timestamp": "2026-12-30T18:55:31.484708+00:00",
+      "mobilization": 0.373,
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 1.0
