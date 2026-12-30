@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30T07:10:46.657725+00:00",
+  "updated_at": "2026-12-30T12:58:38.001078+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.704,
+    "mobilization": 0.513,
     "co_regulation": 1.0,
     "growth": 1.0,
     "torpor": 1.0
   },
   "posture": {
     "dominant_signal": "co_regulation",
-    "estuary_phase": "Braced Estuary",
-    "lichen_state": "Cortex Tightened \u2014 Active Triage",
-    "water_column": "Fast turbid tide; high salinity push from upper shells or acute shocks.",
-    "posture_cue": "Narrow focus to physical readiness, local supply margins, and clear ground truth.",
-    "breath_cycle_seconds": 6.5,
+    "estuary_phase": "Poikilohydric Stasis",
+    "lichen_state": "Curled & Conserving Moisture",
+    "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
+    "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
+    "breath_cycle_seconds": 11.5,
     "half_lives_hours": {
       "mobilization": 12.0,
       "co_regulation": 36.0,
@@ -23,20 +23,6 @@
   },
   "quorum_count": 1,
   "history": [
-    {
-      "timestamp": "2026-12-24T12:59:24.894018+00:00",
-      "mobilization": 0.464,
-      "co_regulation": 0.971,
-      "growth": 0.816,
-      "torpor": 0.934
-    },
-    {
-      "timestamp": "2026-12-24T12:59:30.925201+00:00",
-      "mobilization": 0.477,
-      "co_regulation": 1.0,
-      "growth": 0.866,
-      "torpor": 0.982
-    },
     {
       "timestamp": "2026-12-24T18:52:27.016230+00:00",
       "mobilization": 0.347,
@@ -355,6 +341,20 @@
     {
       "timestamp": "2026-12-30T07:10:46.657725+00:00",
       "mobilization": 0.704,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T12:58:31.901944+00:00",
+      "mobilization": 0.504,
+      "co_regulation": 1.0,
+      "growth": 0.97,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T12:58:38.001078+00:00",
+      "mobilization": 0.513,
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 1.0
