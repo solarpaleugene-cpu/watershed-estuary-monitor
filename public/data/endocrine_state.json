@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30T18:55:31.484708+00:00",
+  "updated_at": "2026-12-31T00:59:44.846148+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.373,
+    "mobilization": 0.275,
     "co_regulation": 1.0,
     "growth": 1.0,
-    "torpor": 1.0
+    "torpor": 0.98
   },
   "posture": {
     "dominant_signal": "co_regulation",
-    "estuary_phase": "Poikilohydric Stasis",
-    "lichen_state": "Curled & Conserving Moisture",
-    "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
-    "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
-    "breath_cycle_seconds": 11.5,
+    "estuary_phase": "Swell & Fruit",
+    "lichen_state": "Hydrated & Photosynthesizing",
+    "water_column": "Clear freshwater replenishment; steady nutrients and low ambient alarm.",
+    "posture_cue": "Good window to build, sew books, repair infrastructure, and place long-horizon bets.",
+    "breath_cycle_seconds": 8.5,
     "half_lives_hours": {
       "mobilization": 12.0,
       "co_regulation": 36.0,
@@ -23,20 +23,6 @@
   },
   "quorum_count": 1,
   "history": [
-    {
-      "timestamp": "2026-12-25T01:05:25.845182+00:00",
-      "mobilization": 0.275,
-      "co_regulation": 1.0,
-      "growth": 1.0,
-      "torpor": 0.958
-    },
-    {
-      "timestamp": "2026-12-25T01:05:31.430367+00:00",
-      "mobilization": 0.283,
-      "co_regulation": 1.0,
-      "growth": 1.0,
-      "torpor": 0.984
-    },
     {
       "timestamp": "2026-12-25T07:10:12.828033+00:00",
       "mobilization": 0.301,
@@ -358,6 +344,20 @@
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T00:59:39.471292+00:00",
+      "mobilization": 0.275,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 0.954
+    },
+    {
+      "timestamp": "2026-12-31T00:59:44.846148+00:00",
+      "mobilization": 0.275,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 0.98
     }
   ]
 }
