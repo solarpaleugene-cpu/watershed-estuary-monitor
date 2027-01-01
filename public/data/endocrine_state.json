@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31T18:51:42.003560+00:00",
+  "updated_at": "2027-01-01T01:09:44.044578+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.192,
+    "mobilization": 0.634,
     "co_regulation": 1.0,
     "growth": 1.0,
-    "torpor": 0.991
+    "torpor": 0.996
   },
   "posture": {
     "dominant_signal": "co_regulation",
-    "estuary_phase": "Swell & Fruit",
-    "lichen_state": "Hydrated & Photosynthesizing",
-    "water_column": "Clear freshwater replenishment; steady nutrients and low ambient alarm.",
-    "posture_cue": "Good window to build, sew books, repair infrastructure, and place long-horizon bets.",
-    "breath_cycle_seconds": 8.5,
+    "estuary_phase": "Braced Estuary",
+    "lichen_state": "Cortex Tightened \u2014 Active Triage",
+    "water_column": "Fast turbid tide; high salinity push from upper shells or acute shocks.",
+    "posture_cue": "Narrow focus to physical readiness, local supply margins, and clear ground truth.",
+    "breath_cycle_seconds": 6.5,
     "half_lives_hours": {
       "mobilization": 12.0,
       "co_regulation": 36.0,
@@ -23,20 +23,6 @@
   },
   "quorum_count": 1,
   "history": [
-    {
-      "timestamp": "2026-12-26T01:02:50.006899+00:00",
-      "mobilization": 0.198,
-      "co_regulation": 1.0,
-      "growth": 0.964,
-      "torpor": 0.963
-    },
-    {
-      "timestamp": "2026-12-26T01:02:56.422538+00:00",
-      "mobilization": 0.198,
-      "co_regulation": 1.0,
-      "growth": 1.0,
-      "torpor": 0.989
-    },
     {
       "timestamp": "2026-12-26T06:58:49.319856+00:00",
       "mobilization": 0.39,
@@ -358,6 +344,20 @@
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 0.991
+    },
+    {
+      "timestamp": "2027-01-01T01:09:37.421280+00:00",
+      "mobilization": 0.634,
+      "co_regulation": 1.0,
+      "growth": 0.963,
+      "torpor": 0.95
+    },
+    {
+      "timestamp": "2027-01-01T01:09:44.044578+00:00",
+      "mobilization": 0.634,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 0.996
     }
   ]
 }
