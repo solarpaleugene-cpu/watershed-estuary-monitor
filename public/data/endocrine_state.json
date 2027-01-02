@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02T00:59:53.471355+00:00",
+  "updated_at": "2027-01-02T06:58:00.539933+00:00",
   "hours_elapsed": 0.0,
   "hormones": {
-    "mobilization": 0.539,
+    "mobilization": 0.525,
     "co_regulation": 1.0,
     "growth": 1.0,
-    "torpor": 0.957
+    "torpor": 1.0
   },
   "posture": {
     "dominant_signal": "co_regulation",
-    "estuary_phase": "Polyphonic Tide",
-    "lichen_state": "Steady Crustose Symbiosis",
-    "water_column": "Mixed brackish equilibrium; distinct organisms reading a shared tide gauge.",
-    "posture_cue": "Keep a steady conversational tempo\u2014host a neighbor, mend a tool, stay loose.",
-    "breath_cycle_seconds": 9.5,
+    "estuary_phase": "Poikilohydric Stasis",
+    "lichen_state": "Curled & Conserving Moisture",
+    "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
+    "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
+    "breath_cycle_seconds": 11.5,
     "half_lives_hours": {
       "mobilization": 12.0,
       "co_regulation": 36.0,
@@ -23,20 +23,6 @@
   },
   "quorum_count": 1,
   "history": [
-    {
-      "timestamp": "2026-12-27T06:57:46.112169+00:00",
-      "mobilization": 0.453,
-      "co_regulation": 1.0,
-      "growth": 0.968,
-      "torpor": 1.0
-    },
-    {
-      "timestamp": "2026-12-27T06:57:53.588243+00:00",
-      "mobilization": 0.453,
-      "co_regulation": 1.0,
-      "growth": 1.0,
-      "torpor": 1.0
-    },
     {
       "timestamp": "2026-12-27T12:54:04.899199+00:00",
       "mobilization": 0.41,
@@ -358,6 +344,20 @@
       "co_regulation": 1.0,
       "growth": 1.0,
       "torpor": 0.957
+    },
+    {
+      "timestamp": "2027-01-02T06:57:52.820801+00:00",
+      "mobilization": 0.525,
+      "co_regulation": 1.0,
+      "growth": 0.967,
+      "torpor": 1.0
+    },
+    {
+      "timestamp": "2027-01-02T06:58:00.539933+00:00",
+      "mobilization": 0.525,
+      "co_regulation": 1.0,
+      "growth": 1.0,
+      "torpor": 1.0
     }
   ]
 }
