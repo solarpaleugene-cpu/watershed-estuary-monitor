@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-02T12:51:48.822736+00:00",
+  "generated_at": "2027-01-02T18:48:36.037205+00:00",
   "region": {
     "id": "eugene-lane-or",
     "label": "Willamette Valley / Lane County Estuary",
@@ -89,8 +89,8 @@
       "fallback_value": 5420,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 9412.836,
-      "surprise_z": -1.33,
+      "prior_predicted": 9230.588,
+      "surprise_z": -1.31,
       "precision": 0.45
     },
     {
@@ -113,8 +113,8 @@
       "fallback_value": 6.4,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 10.543,
-      "surprise_z": -1.11,
+      "prior_predicted": 10.086,
+      "surprise_z": -1.05,
       "precision": 0.45
     },
     {
@@ -137,8 +137,8 @@
       "fallback_value": 44.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 39.693,
-      "surprise_z": 1.16,
+      "prior_predicted": 41.112,
+      "surprise_z": 0.73,
       "precision": 0.45
     },
     {
@@ -161,8 +161,8 @@
       "fallback_value": 1015.2,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 1007.909,
-      "surprise_z": 1.11,
+      "prior_predicted": 1008.574,
+      "surprise_z": 1.08,
       "precision": 0.45
     },
     {
@@ -185,8 +185,8 @@
       "fallback_value": 24,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 31.355,
-      "surprise_z": -1.14,
+      "prior_predicted": 32.922,
+      "surprise_z": -1.3,
       "precision": 0.45
     },
     {
@@ -209,8 +209,8 @@
       "fallback_value": 36.5,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 33.657,
-      "surprise_z": 1.51,
+      "prior_predicted": 33.587,
+      "surprise_z": 1.5,
       "precision": 0.45
     },
     {
@@ -233,8 +233,8 @@
       "fallback_value": 427.8,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 430.172,
-      "surprise_z": -1.39,
+      "prior_predicted": 430.365,
+      "surprise_z": -1.46,
       "precision": 0.45
     },
     {
@@ -281,8 +281,8 @@
       "fallback_value": 112,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 121.956,
-      "surprise_z": -1.45,
+      "prior_predicted": 122.282,
+      "surprise_z": -1.47,
       "precision": 0.45
     },
     {
@@ -521,8 +521,8 @@
       "fallback_value": 2.67,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 2.46,
-      "surprise_z": 0.35,
+      "prior_predicted": 2.523,
+      "surprise_z": 0.28,
       "precision": 0.45
     },
     {
@@ -545,8 +545,8 @@
       "fallback_value": 428,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 524.148,
-      "surprise_z": -1.16,
+      "prior_predicted": 519.628,
+      "surprise_z": -1.17,
       "precision": 0.45
     },
     {
@@ -569,8 +569,8 @@
       "fallback_value": 34,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 30.709,
-      "surprise_z": 0.49,
+      "prior_predicted": 35.201,
+      "surprise_z": -0.14,
       "precision": 0.45
     },
     {
@@ -593,7 +593,7 @@
       "fallback_value": 15840,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 16760.384,
+      "prior_predicted": 16759.723,
       "surprise_z": -1.42,
       "precision": 0.45
     },
@@ -641,8 +641,8 @@
       "fallback_value": 0.69,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 0.728,
-      "surprise_z": -1.06,
+      "prior_predicted": 0.74,
+      "surprise_z": -1.24,
       "precision": 0.45
     },
     {
@@ -689,8 +689,8 @@
       "fallback_value": 71.0,
       "latency_ms": null,
       "fetch_error": null,
-      "prior_predicted": 64.939,
-      "surprise_z": 0.22,
+      "prior_predicted": 64.915,
+      "surprise_z": 0.23,
       "precision": 1.0
     },
     {
@@ -743,18 +743,18 @@
   },
   "endocrine": {
     "hormones": {
-      "mobilization": 0.512,
+      "mobilization": 0.71,
       "co_regulation": 1.0,
       "growth": 1.0,
-      "torpor": 1.0
+      "torpor": 0.992
     },
     "posture": {
       "dominant_signal": "co_regulation",
-      "estuary_phase": "Poikilohydric Stasis",
-      "lichen_state": "Curled & Conserving Moisture",
-      "water_column": "Slack low tide; high cross-domain noise or nocturnal recovery window.",
-      "posture_cue": "Step away from long-range optimization. Rest, prune noise, tend the hearth.",
-      "breath_cycle_seconds": 11.5,
+      "estuary_phase": "Braced Estuary",
+      "lichen_state": "Cortex Tightened \u2014 Active Triage",
+      "water_column": "Fast turbid tide; high salinity push from upper shells or acute shocks.",
+      "posture_cue": "Narrow focus to physical readiness, local supply margins, and clear ground truth.",
+      "breath_cycle_seconds": 6.5,
       "half_lives_hours": {
         "mobilization": 12.0,
         "co_regulation": 36.0,
@@ -765,10 +765,10 @@
     "hours_elapsed": 0.0
   },
   "active_inference": {
-    "cycles": 81,
-    "calibration_score": 0.949,
-    "max_surprise_z": 1.51,
-    "mean_abs_z": 0.63,
+    "cycles": 83,
+    "calibration_score": 0.948,
+    "max_surprise_z": 1.5,
+    "mean_abs_z": 0.61,
     "surprise_count": 1,
     "surprises": [
       {
@@ -776,10 +776,10 @@
         "nidra_sense": "Hydration / Soil Moisture",
         "cluster": "biophysical",
         "observed": 36.5,
-        "predicted": 33.468,
+        "predicted": 33.393,
         "unit": "% vol",
-        "z": 1.51,
-        "z_signed": 1.51,
+        "z": 1.5,
+        "z_signed": 1.5,
         "direction": "above_prior"
       }
     ],
@@ -797,30 +797,13 @@
       "epistemic_integrity": 1.0
     },
     "couplings": {
-      "generated_at": "2027-01-02T12:51:48.830445+00:00",
+      "generated_at": "2027-01-02T18:48:36.042555+00:00",
       "status": "active",
-      "sample_count": 40,
+      "sample_count": 41,
       "min_samples": 8,
       "cadence_hours": 5.9,
       "dynamic_channel_count": 13,
       "couplings": [
-        {
-          "source_id": "biophysical_baroception",
-          "source_number": 4,
-          "source_name": "Baroception",
-          "source_cluster": "biophysical",
-          "target_id": "biophysical_flow",
-          "target_number": 1,
-          "target_name": "Fluid Flow / Kinesthesia",
-          "target_cluster": "biophysical",
-          "r": 0.789,
-          "t_stat": 7.71,
-          "n": 38,
-          "lag_cycles": 2,
-          "lag_hours": 11.8,
-          "direction": "positive",
-          "cross_domain": false
-        },
         {
           "source_id": "meta_magnetoreception",
           "source_number": 19,
@@ -830,11 +813,28 @@
           "target_number": 20,
           "target_name": "Solar Wind / Radiation Sense",
           "target_cluster": "meta_noetic",
-          "r": 0.78,
-          "t_stat": 7.59,
-          "n": 39,
+          "r": 0.772,
+          "t_stat": 7.5,
+          "n": 40,
           "lag_cycles": 1,
           "lag_hours": 5.9,
+          "direction": "positive",
+          "cross_domain": false
+        },
+        {
+          "source_id": "biophysical_baroception",
+          "source_number": 4,
+          "source_name": "Baroception",
+          "source_cluster": "biophysical",
+          "target_id": "biophysical_flow",
+          "target_number": 1,
+          "target_name": "Fluid Flow / Kinesthesia",
+          "target_cluster": "biophysical",
+          "r": 0.765,
+          "t_stat": 7.23,
+          "n": 39,
+          "lag_cycles": 2,
+          "lag_hours": 11.8,
           "direction": "positive",
           "cross_domain": false
         },
@@ -847,9 +847,9 @@
           "target_number": 9,
           "target_name": "Acoustic / Bio-Chorus",
           "target_cluster": "biophysical",
-          "r": -0.736,
-          "t_stat": 6.7,
-          "n": 40,
+          "r": -0.739,
+          "t_stat": 6.86,
+          "n": 41,
           "lag_cycles": 0,
           "lag_hours": 0.0,
           "direction": "inverse",
@@ -864,9 +864,9 @@
           "target_number": 19,
           "target_name": "Magnetoreception",
           "target_cluster": "meta_noetic",
-          "r": 0.663,
-          "t_stat": 5.46,
-          "n": 40,
+          "r": 0.66,
+          "t_stat": 5.49,
+          "n": 41,
           "lag_cycles": 0,
           "lag_hours": 0.0,
           "direction": "positive",
@@ -881,9 +881,9 @@
           "target_number": 9,
           "target_name": "Acoustic / Bio-Chorus",
           "target_cluster": "biophysical",
-          "r": -0.706,
-          "t_stat": 6.15,
-          "n": 40,
+          "r": -0.697,
+          "t_stat": 6.06,
+          "n": 41,
           "lag_cycles": 0,
           "lag_hours": 0.0,
           "direction": "inverse",
@@ -898,13 +898,30 @@
           "target_number": 20,
           "target_name": "Solar Wind / Radiation Sense",
           "target_cluster": "meta_noetic",
-          "r": 0.634,
-          "t_stat": 4.92,
-          "n": 38,
+          "r": 0.632,
+          "t_stat": 4.96,
+          "n": 39,
           "lag_cycles": 2,
           "lag_hours": 11.8,
           "direction": "positive",
           "cross_domain": true
+        },
+        {
+          "source_id": "biophysical_carbon_sink",
+          "source_number": 7,
+          "source_name": "Thermal / Carbon Sink Load",
+          "source_cluster": "biophysical",
+          "target_id": "biophysical_turbidity",
+          "target_number": 2,
+          "target_name": "Turbidity / Ocular Clarity",
+          "target_cluster": "biophysical",
+          "r": -0.671,
+          "t_stat": 5.59,
+          "n": 40,
+          "lag_cycles": 1,
+          "lag_hours": 5.9,
+          "direction": "inverse",
+          "cross_domain": false
         },
         {
           "source_id": "biophysical_hydration",
@@ -915,56 +932,39 @@
           "target_number": 21,
           "target_name": "Auroral / Ionospheric Glow",
           "target_cluster": "meta_noetic",
-          "r": 0.632,
-          "t_stat": 5.03,
-          "n": 40,
+          "r": 0.61,
+          "t_stat": 4.81,
+          "n": 41,
           "lag_cycles": 0,
           "lag_hours": 0.0,
           "direction": "positive",
           "cross_domain": true
-        },
-        {
-          "source_id": "meta_magnetoreception",
-          "source_number": 19,
-          "source_name": "Magnetoreception",
-          "source_cluster": "meta_noetic",
-          "target_id": "meta_aurora",
-          "target_number": 21,
-          "target_name": "Auroral / Ionospheric Glow",
-          "target_cluster": "meta_noetic",
-          "r": 0.672,
-          "t_stat": 5.59,
-          "n": 40,
-          "lag_cycles": 0,
-          "lag_hours": 0.0,
-          "direction": "positive",
-          "cross_domain": false
         }
       ],
       "live_uptime": {
         "biophysical_flow": 1.0,
         "biophysical_turbidity": 1.0,
         "biophysical_thermoreception": 1.0,
-        "biophysical_baroception": 0.975,
+        "biophysical_baroception": 0.976,
         "biophysical_olfaction": 1.0,
         "biophysical_hydration": 1.0,
-        "biophysical_carbon_sink": 0.875,
+        "biophysical_carbon_sink": 0.878,
         "biophysical_biochorus": 1.0,
         "civic_enteric": 1.0,
         "meta_magnetoreception": 1.0,
         "meta_solar_wind": 1.0,
         "meta_aurora": 1.0,
-        "meta_orbital_vestibular": 0.875,
+        "meta_orbital_vestibular": 0.878,
         "meta_chronoception": 1.0
       },
-      "note": "Scanned 13 dynamic channels across 40 longitudinal cycles (~5.9h cadence); surfaced 8 statistically significant couplings."
+      "note": "Scanned 13 dynamic channels across 41 longitudinal cycles (~5.9h cadence); surfaced 8 statistically significant couplings."
     }
   },
   "briefings": {
     "seneschal": {
       "label": "Seneschal Mode \u2014 Quantitative Redline Audit",
       "headline": "4 watch/redline channels \u00b7 1 prediction surprises",
-      "body": "Audit: 0 live feeds, 2 manual nodes, 23 regional seeds, 1 opt-in/unconnected. Lowest margin channels: #23 CRASH Margin (Time-to-Impact) (1.8 days, score 6); #7 Thermal / Carbon Sink Load (427.8 ppm, score 22); #13 Shelter / Proprioceptive Envelope (51.8 % hh, score 28). Active-inference deltas: #6 Hydration / Soil Moisture (z=+1.51) LEO CRASH baseline at 1.8 days; AQ composite 70/100.",
+      "body": "Audit: 0 live feeds, 2 manual nodes, 23 regional seeds, 1 opt-in/unconnected. Lowest margin channels: #23 CRASH Margin (Time-to-Impact) (1.8 days, score 6); #7 Thermal / Carbon Sink Load (427.8 ppm, score 22); #13 Shelter / Proprioceptive Envelope (51.8 % hh, score 28). Active-inference deltas: #6 Hydration / Soil Moisture (z=+1.50) LEO CRASH baseline at 1.8 days; AQ composite 70/100.",
       "flagged_channels": [
         "meta_crash_margin",
         "biophysical_carbon_sink",
@@ -973,9 +973,9 @@
     },
     "somatic": {
       "label": "Somatic Mode \u2014 Poikilohydric Posture",
-      "headline": "Poikilohydric Stasis \u00b7 Curled & Conserving Moisture",
-      "body": "Estuary Phase: Poikilohydric Stasis (Curled & Conserving Moisture). Slack low tide; high cross-domain noise or nocturnal recovery window. Posture: Step away from long-range optimization. Rest, prune noise, tend the hearth.",
-      "breath_cycle_seconds": 11.5
+      "headline": "Braced Estuary \u00b7 Cortex Tightened \u2014 Active Triage",
+      "body": "Estuary Phase: Braced Estuary (Cortex Tightened \u2014 Active Triage). Fast turbid tide; high salinity push from upper shells or acute shocks. Posture: Narrow focus to physical readiness, local supply margins, and clear ground truth.",
+      "breath_cycle_seconds": 6.5
     }
   },
   "witness_seat": {
